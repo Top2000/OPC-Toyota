@@ -1,0 +1,25 @@
+Toyota C-HR Editor Android 1.0 — 2026-12-29
+Application ID: pl.chreditor.toyota
+Android minSdk 26, targetSdk 35, versionCode 1
+Source: derived independently from Opel IPC Android 2.2.
+Native compilation: PASS (deprecated Android APIs / Java 8 target warnings).
+Android resources and DEX: PASS.
+JavaScript simulation:
+PASS ble single fallback no oil/hybrid: true requests: 50
+PASS classic group no oil/hybrid: false requests: 42
+PASS serial group no oil/hybrid: false requests: 22
+Native JVM guard: PASS (independent allowlist, no approval, stale scan/PID, movement, conflicting replies, single-use).
+APK signature:
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Toyota CHR Editor Development, O=Development, C=PL
+Signer #1 certificate SHA-256 digest: 1ec40228f991558fafab034cf04cf1887dc7318d35d2c663bd0691c048bacfeb
+APK SHA-256:
+4e2eb81555f5434d212a307ce1b066de51480f3835c2639b1eb0cf41db21f91d  Toyota_CHR_Editor_Android_v1.0.apk
+Physical device and vehicle verification: NOT PERFORMED.
