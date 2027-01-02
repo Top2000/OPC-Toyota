@@ -1,0 +1,30 @@
+Toyota C-HR Editor Android 1.1 — 2027-01-02
+Application ID: pl.chreditor.toyota
+Android minSdk 26, targetSdk 35, versionCode 2
+Native source unchanged from v1.0; scheduler/CSV/UI modified.
+Native compilation: PASS (deprecated Android APIs / Java 8 target warnings).
+Android resources and DEX: PASS.
+JavaScript simulation (including CSV layout/ages, scope switching):
+PASS ble single fallback no oil/hybrid: true missing RPM: true requests: 44
+PASS classic group no oil/hybrid: false missing RPM: false requests: 45
+PASS serial group no oil/hybrid: false missing RPM: false requests: 26
+Native JVM guard: PASS (unchanged; independent allowlist, no approval, stale scan/PID, movement, conflicting replies, single-use).
+Synthetic benchmark (90 ms per adapter reply, CAN group fallback):
+{"version":"1.0","durationMs":8026,"mockReplyMs":90,"queries":52,"samples":6,"speedQueries":14,"rpmQueries":13,"backgroundQueries":14}
+{"version":"1.1","durationMs":8026,"mockReplyMs":90,"queries":68,"samples":25,"speedQueries":22,"rpmQueries":22,"backgroundQueries":0}
+Real throughput depends on ECU, adapter and chosen tiles. Snapshot rate != per-PID rate.
+APK signature:
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Toyota CHR Editor Development, O=Development, C=PL
+Signer #1 certificate SHA-256 digest: 1ec40228f991558fafab034cf04cf1887dc7318d35d2c663bd0691c048bacfeb
+Signature certificate fingerprint matches v1.0. Same package and higher versionCode.
+APK SHA-256:
+ccc4ebb4b93d6972824e775f93ee04ba727793b2a93ada38378a1e08c12cc1c3  Toyota_CHR_Editor_Android_v1.1.apk
+Physical device and vehicle verification v1.1: NOT PERFORMED.

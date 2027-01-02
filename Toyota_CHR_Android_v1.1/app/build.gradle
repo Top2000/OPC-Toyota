@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'pl.chreditor.toyota'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'pl.chreditor.toyota'
+        minSdk 26
+        targetSdk 35
+        versionCode 2
+        versionName '1.1'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+}
